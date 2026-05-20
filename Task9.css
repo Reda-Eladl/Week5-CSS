@@ -1,0 +1,99 @@
+:root{
+    --background-color:#eee
+}
+
+.page {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    padding: 10px;
+    flex-wrap: wrap;
+}
+
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    height: 45px;
+    margin-bottom: 10px;
+}
+
+.logo {
+   background-color: var(--background-color);
+    width: 80px;
+    height: 45px;
+    text-align: center;
+    line-height: 35px;
+}
+
+.links {
+        display: flex;
+    background-color: var(--background-color);
+    list-style: none;
+    height: 45px;
+    line-height: 45px;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 15px;
+    width: 1020px;
+    padding-right: 10px;   
+     
+}
+
+
+.main-area {
+    display: flex;
+    justify-content: space-between;
+    align-self: center;
+    width: 100%;
+    height: 585px;
+    margin-bottom: 10px;
+}
+
+.content {
+   background-color: var(--background-color);
+    width: 70%;
+    height: 100%;
+    margin-right: 10px;
+    padding-left: 15px;
+    line-height: 40px;
+}
+
+.sidebar {
+    background-color: var(--background-color);
+    width: 30%;
+    height: 100%;
+    padding-left: 15px;
+    line-height: 40px;
+}
+
+.footer{
+    display: flex;
+    align-self: flex-end;
+    justify-content: space-between;
+    width: 100%;
+    height: 40px;
+}
+
+.copyright {
+    display: flex;
+   background-color: var(--background-color);
+   padding-left: 10px;
+    width: 50%;
+    height: 100%;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.design {
+     display: flex;
+   background-color: var(--background-color);
+   padding-right: 10px;
+    width: 50%;
+    height: 100%;
+    line-height: 20px;
+    justify-content: flex-end;
+    align-items: center;
+}

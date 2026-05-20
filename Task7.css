@@ -1,0 +1,46 @@
+
+.parent {
+  display: flex;
+    background-color: #eee;
+    width: 600px;
+    height: 300px;
+    margin: auto;
+    justify-content: space-between;
+    padding: 10px;
+    flex-direction: column;
+    
+}
+
+.parent div {
+   background-color: rgb(66 131 117);;
+    color: white;
+    text-align: center;
+    font-weight: bold;
+}
+
+
+.one {
+
+    width: 30px;
+    height: 80px;
+    line-height: 4.5;
+    align-self: flex-end;
+
+}
+
+.two {
+    align-self: flex-start;
+    width: 50%;
+    height: 70px;
+    line-height: 4;
+
+    
+}
+
+.three {
+   
+    width: 30px;
+    height: 80px;
+    line-height: 4.5;
+    align-self: flex-end;
+}

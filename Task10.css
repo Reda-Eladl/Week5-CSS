@@ -1,0 +1,51 @@
+div {
+    background-color: #eee;
+    width: 600px;
+    height: 100px;
+    position: relative;
+    margin: 20px auto;
+    text-align: center;
+    line-height: 100px;
+    font-weight: bolder;
+    font-size: 40px;
+    letter-spacing: 5px;
+    border-left: 10px solid orange;
+    border-right: 10px solid #5651ca;
+    
+}
+
+div::first-letter {
+    color: orange;
+}
+
+div::before {
+    content: "";
+    width: 100%;
+    height: 10px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    background-image: linear-gradient( to right,
+        orange 0% ,orange 20%, 
+        rgb(40, 170, 213) 20% ,rgb(40, 170, 213) 40% ,
+        rgb(22, 183, 22) 40% ,rgb(22, 183, 22) 60% ,
+        red 60% ,red 80% ,
+        #5651ca 80% ,#5651ca 100%  
+    );
+}
+
+div::after {
+    content: "";
+    width: 100%;
+    height: 10px;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    background-image: linear-gradient( to right,
+        orange 0% ,orange 20%, 
+        rgb(40, 170, 213) 20% ,rgb(40, 170, 213) 40% ,
+        rgb(22, 183, 22) 40% ,rgb(22, 183, 22) 60% ,
+        red 60% ,red 80% ,
+        #5651ca 80% ,#5651ca 100%  
+    );
+}

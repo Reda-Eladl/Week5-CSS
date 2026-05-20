@@ -1,0 +1,46 @@
+
+.parent {
+    display: flex;
+    background-color: #eee;
+    width: 600px;
+    height: 300px;
+    margin: auto;
+    justify-content: space-between;
+    padding: 10px;
+    
+    
+}
+
+.parent div {
+    width: calc(68% / 4);
+    height: 50%;
+    color: white;
+    text-align: center;
+    font-weight: bold;
+    line-height: 8;
+}
+
+
+.one {
+    order: 2;
+    background-color: orange;
+    
+}
+
+.two {
+    order: 3;
+    background-color: #8bbb42;
+    align-self: flex-end;
+}
+
+.three {
+    order: 4;
+    background-color: rgb(84 69 69);
+    
+}
+
+.four {
+    order: 1;
+    background-color: rgb(111, 46, 152);
+    align-self: flex-end;
+}

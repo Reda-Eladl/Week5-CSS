@@ -1,0 +1,21 @@
+div {
+    color: transparent !important;
+  background-color: #eee !important;
+  font-size: 20px !important;
+  text-align: center;
+  font-weight: bold;
+  width: 400px;
+    margin: auto;
+    border: 0 !important;
+    position: relative;
+}
+div::after {
+    content: "Elzero";
+    color: black !important;
+    text-align: center;
+    font-weight: bolder;
+    position: absolute;
+    left: 50%;
+    margin-left: -30px;
+    
+}

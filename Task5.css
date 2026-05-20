@@ -1,0 +1,23 @@
+
+.parent {
+   display: flex;
+    background-color: #eee;
+    width: 600px;
+    height: 300px;
+    margin: auto;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-content: space-between;
+    padding: 10px;
+    
+}
+
+.parent div {
+   background-color: orange;
+    color: white;
+    width: calc(94% / 3);
+    height: 40px;
+    text-align: center;
+    font-weight: bold;
+    line-height: 2;
+}
